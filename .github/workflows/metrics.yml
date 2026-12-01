@@ -7,21 +7,50 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    # This workflow commits the generated SVGs back to main. Reacting to every
+    # push made it re-run on its own output (and on the other workflow's
+    # commits) forever, so only react to edits of this file.
+    paths:
+      - ".github/workflows/metrics.yml"
 
 permissions:
   contents: write
 
+# Metrics and "Charts and cards" both commit to main. Sharing a concurrency
+# group keeps the two writers from racing each other's push.
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
 jobs:
   metrics:
     runs-on: ubuntu-latest
+    env:
+      METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
     steps:
+      # The METRICS_TOKEN secret was revoked while still being referenced, so
+      # every run failed with "Bad credentials". Validate it here and fall back
+      # to the built-in workflow token if it is missing or rejected, instead of
+      # letting a stale secret break the whole pipeline. Only private
+      # contribution counts differ between the two tokens.
+      - name: Check the GitHub token
+        run: |
+          if [ -n "$METRICS_TOKEN" ] && curl -fsS -o /dev/null 2>/dev/null \
+               -H "Authorization: Bearer $METRICS_TOKEN" \
+               https://api.github.com/user; then
+            echo "METRICS_TOKEN is valid"
+          else
+            echo "METRICS_TOKEN missing or rejected - using GITHUB_TOKEN"
+            echo "METRICS_TOKEN=${{ secrets.GITHUB_TOKEN }}" >> "$GITHUB_ENV"
+          fi
+
       # ------------------------------------------------------------------ #
       # The 3D isometric contribution calendar
       # ------------------------------------------------------------------ #
       - name: Isometric contribution calendar
         uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ env.METRICS_TOKEN }}
           user: vib3withsimran
           filename: assets/metrics.isocalendar.svg
           base: ""
@@ -35,7 +64,7 @@ jobs:
       - name: Languages
         uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ env.METRICS_TOKEN }}
           user: vib3withsimran
           filename: assets/metrics.languages.svg
           base: ""
@@ -52,7 +81,7 @@ jobs:
       - name: Achievements
         uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ env.METRICS_TOKEN }}
           user: vib3withsimran
           filename: assets/metrics.achievements.svg
           base: ""

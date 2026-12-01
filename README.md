@@ -92,9 +92,9 @@ and I solve problems for fun when neither of those is cooperating.
 
 <!-- Snake eats the contribution graph -->
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vib3withsimran/vib3withsimran/snake-output/github-snake-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vib3withsimran/vib3withsimran/snake-output/github-snake.svg">
-<img src="https://raw.githubusercontent.com/vib3withsimran/vib3withsimran/snake-output/github-snake.svg" width="100%" alt="snake eating the contribution graph">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vib3withsimran/vib3withsimran/snake-output/snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vib3withsimran/vib3withsimran/snake-output/snake.svg">
+<img src="https://raw.githubusercontent.com/vib3withsimran/vib3withsimran/snake-output/snake.svg" width="100%" alt="snake eating the contribution graph">
 </picture>
 
 </div>

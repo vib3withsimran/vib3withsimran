@@ -16,6 +16,12 @@ on:
 permissions:
   contents: write
 
+# Metrics also commits to main; sharing a concurrency group serialises the
+# two writers instead of letting one fail on a non-fast-forward push.
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
 jobs:
   radar:
     runs-on: ubuntu-latest
@@ -41,10 +47,13 @@ jobs:
             --limit 7 --values --curve 0.4 \
             --exclude "shell,makefile,dockerfile,batchfile,procfile"
 
-      # Self-hosted stat and repo cards
+      # Self-hosted stat, trophy and repo cards
       - name: Stat and repo cards
         env:
-          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          # Must be a valid token: cards.py sends it to the GitHub API. The
+          # METRICS_TOKEN secret was rejected with "Bad credentials", which is
+          # what failed this step, so use the workflow token instead.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python scripts/cards.py \
             --user "${{ github.repository_owner }}" \
@@ -56,5 +65,20 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/radar-*.svg assets/card-*.svg
-          git diff --staged --quiet || git commit -m "chore: refresh charts and cards"
-          git push
+          if git diff --staged --quiet; then
+            echo "assets unchanged, nothing to commit"
+            exit 0
+          fi
+          git commit -m "chore: refresh charts and cards"
+          # main can move while this job runs (Metrics commits to it too), so
+          # rebase onto the latest tip and retry rather than failing on a
+          # non-fast-forward push.
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then
+              exit 0
+            fi
+            echo "push attempt $attempt failed, retrying..."
+            git rebase --abort || true
+            sleep 5
+          done
+          exit 1
