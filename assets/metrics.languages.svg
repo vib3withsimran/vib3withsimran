@@ -21,8 +21,8 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="405.8580688050523" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="405.8580688050523" y="0" width="54.14193119494765" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="405.85716897405644" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="405.85716897405644" y="0" width="54.142831025943586" height="8" fill="#e34c26"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
