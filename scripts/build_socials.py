@@ -26,7 +26,7 @@ T = {
 LINKS = [
     ("GITHUB", "github.com/vib3withsimran"),
     ("LINKEDIN", "linkedin.com/in/mssimran"),
-    ("PORTFOLIO", "simran-os-portfolio.netlify.app"),
+    ("PORTFOLIO", "simran.is-a.dev"),
     ("MAIL", "mssimran093@gmail.com"),
     ("X", "x.com/Simran142007"),
     ("INSTAGRAM", "instagram.com/vib3with.simran"),

@@ -18,7 +18,8 @@
 <!-- SOCIALS -->
 <a href="https://linkedin.com/in/mssimran"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:mssimran093@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://simran-os-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://x.com/Simran142007"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+<a href="https://simran.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://codolio.com/profile/vib3withsimran"><img src="https://img.shields.io/badge/Codolio-EA4335?style=for-the-badge&logo=datacamp&logoColor=white" alt="Codolio"></a>
 <a href="https://leetcode.com/u/vib3withsimran"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 <a href="https://www.codeforces.com/profile/vib3withsimran"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
@@ -35,8 +36,8 @@ $ cat about.txt
 Hi, I'm **Simran Gupta** (she/her). I build polished web apps that sit somewhere between clean UI and solid engineering,
 and I solve problems for fun when neither of those is cooperating.
 
-- Currently building **[StayHub](https://github.com/vib3withsimran/StayHub)**
-- Portfolio: **[simran-os-portfolio.netlify.app](https://simran-os-portfolio.netlify.app)**
+- Currently building **[AI Context Companion](https://github.com/vib3withsimran/AI-Context-Companion)**
+- Portfolio: **[simran.is-a.dev](https://simran.is-a.dev/)**
 - Learning **Machine Learning**
 - Consistent in **DSA**
 - Fun fact: **I started coding seriously because I wanted to build things I wished existed.**
@@ -48,6 +49,8 @@ and I solve problems for fun when neither of those is cooperating.
 ## `~/` toolbox
 
 <img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,nodejs,python,fastapi,mongodb,postgresql,mysql,tailwind,git,github,vscode,html,css&perline=11" alt="tech stack">
+<br>
+<img src="https://img.shields.io/badge/MV3%20Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MV3 extension">
 
 </div>
 
@@ -115,6 +118,18 @@ and I solve problems for fun when neither of those is cooperating.
 <img src="assets/metrics.languages.svg" height="165" alt="most used languages">
 <br><br>
 <img src="assets/metrics.achievements.svg" width="90%" alt="achievements">
+<br><br>
+<!-- AI Context Companion — stars and forks are live, refreshed by scripts/cards.py -->
+<a href="https://github.com/vib3withsimran/AI-Context-Companion">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/card-AI-Context-Companion-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/card-AI-Context-Companion-light.svg">
+<img src="assets/card-AI-Context-Companion-dark.svg" width="420" alt="AI Context Companion">
+</picture>
+</a>
+<br>
+<img src="https://img.shields.io/badge/Installs-500%2B-39D353?style=for-the-badge" alt="500+ installs">
+<img src="https://img.shields.io/badge/Daily%20users-90%2B-39D353?style=for-the-badge" alt="90+ daily users">
 
 </div>
 
@@ -128,11 +143,11 @@ and I solve problems for fun when neither of those is cooperating.
 <table>
 <tr>
 <td width="50%">
-<a href="https://github.com/vib3withsimran/StayHub">
+<a href="https://github.com/vib3withsimran/AI-Context-Companion">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/card-StayHub-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="assets/card-StayHub-light.svg">
-<img src="assets/card-StayHub-dark.svg" width="420" alt="StayHub">
+<source media="(prefers-color-scheme: dark)" srcset="assets/card-AI-Context-Companion-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/card-AI-Context-Companion-light.svg">
+<img src="assets/card-AI-Context-Companion-dark.svg" width="420" alt="AI Context Companion">
 </picture>
 </a>
 </td>
@@ -148,20 +163,20 @@ and I solve problems for fun when neither of those is cooperating.
 </tr>
 <tr>
 <td width="50%">
-<a href="https://github.com/vib3withsimran/DocPulse-Intelligence">
+<a href="https://github.com/vib3withsimran/Munim-AI---Your-WhatsApp-Is-Your-Assistant-and-Your-Ledge">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/card-DocPulse-Intelligence-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="assets/card-DocPulse-Intelligence-light.svg">
-<img src="assets/card-DocPulse-Intelligence-dark.svg" width="420" alt="DocPulse-Intelligence">
+<source media="(prefers-color-scheme: dark)" srcset="assets/card-Munim-AI-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/card-Munim-AI-light.svg">
+<img src="assets/card-Munim-AI-dark.svg" width="420" alt="Munim AI">
 </picture>
 </a>
 </td>
 <td width="50%">
-<a href="https://github.com/vib3withsimran/Prompt-improver-extension">
+<a href="https://github.com/fossasia/eventyay">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/card-Prompt-improver-extension-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="assets/card-Prompt-improver-extension-light.svg">
-<img src="assets/card-Prompt-improver-extension-dark.svg" width="420" alt="Prompt-improver-extension">
+<source media="(prefers-color-scheme: dark)" srcset="assets/card-Eventyay-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/card-Eventyay-light.svg">
+<img src="assets/card-Eventyay-dark.svg" width="420" alt="Eventyay">
 </picture>
 </a>
 </td>
@@ -171,10 +186,10 @@ and I solve problems for fun when neither of those is cooperating.
 
 | project | stack |
 |---|---|
-| **[StayHub](https://github.com/vib3withsimran/StayHub)** | `Node.js` `Express` `MongoDB` `EJS` |
+| **[AI Context Companion](https://github.com/vib3withsimran/AI-Context-Companion)** | `TypeScript` |
 | **[ExplainLikeMyTeacher](https://github.com/vib3withsimran/ExplainLikeMyTeacher)** | `TypeScript` `React Native` |
-| **[DocPulse-Intelligence](https://github.com/vib3withsimran/DocPulse-Intelligence)** | `Python` `HuggingFace` |
-| **[Prompt-improver-extension](https://github.com/vib3withsimran/Prompt-improver-extension)** | `React` `TypeScript` `Supabase` |
+| **[Munim AI](https://github.com/vib3withsimran/Munim-AI---Your-WhatsApp-Is-Your-Assistant-and-Your-Ledge)** | `Python` `TypeScript` |
+| **[Eventyay](https://github.com/fossasia/eventyay)** | `Python` `Vue` `JavaScript` |
 
 </sub>
 </div>
