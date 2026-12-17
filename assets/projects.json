@@ -1,24 +1,25 @@
 {
   "projects": [
     {
-      "repo": "StayHub",
-      "description": "Property rental platform — a full-stack web application for browsing, creating, editing, and managing property listings."
+      "repo": "AI-Context-Companion",
+      "title": "AI Context Companion",
+      "description": "Keeps context, code, decisions and fixes across Claude, ChatGPT, Gemini and DeepSeek without retyping prompts."
     },
     {
       "repo": "ExplainLikeMyTeacher",
       "description": "AI-powered learning assistant that explains concepts like a patient teacher."
     },
     {
-      "repo": "SafeWalk",
-      "description": "Community safety navigation app for safer walks."
+      "repo": "Munim-AI---Your-WhatsApp-Is-Your-Assistant-and-Your-Ledge",
+      "title": "Munim AI",
+      "slug": "Munim-AI",
+      "description": "Turns a seller's WhatsApp into an assistant and a self-filling customer ledger."
     },
     {
-      "repo": "DocPulse-Intelligence",
-      "description": "Document intelligence — extract, analyze, and understand documents with AI."
-    },
-    {
-      "repo": "Prompt-improver-extension",
-      "description": "Chrome extension (MV3) that improves your AI prompts before you send them."
+      "repo": "fossasia/eventyay",
+      "title": "Eventyay",
+      "slug": "Eventyay",
+      "description": "Open source event management, ticketing, talks, schedules and video platform."
     }
   ]
 }

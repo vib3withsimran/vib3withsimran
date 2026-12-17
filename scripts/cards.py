@@ -493,21 +493,31 @@ def main(argv=None):
     by_name = {r["name"].lower(): r for r in repos}
 
     for entry in wanted:
-        src = by_name.get(entry["repo"].lower())
+        repo_ref = entry["repo"]
+        src = by_name.get(repo_ref.lower())
+        if not src and "/" in repo_ref:
+            # "owner/repo" entries point at repos outside this account.
+            try:
+                src = rest(f"/repos/{repo_ref}", token)
+            except urllib.error.HTTPError as e:
+                print(f"  !! {repo_ref} not reachable (HTTP {e.code}), skipped",
+                      file=sys.stderr)
+                continue
         if not src:
-            print(f"  !! {entry['repo']} not found on the account, skipped")
+            print(f"  !! {repo_ref} not found on the account, skipped")
             continue
+        slug = entry.get("slug") or src["name"]
         card = {
-            "name": src["name"],
+            "name": entry.get("title") or src["name"],
             "description": entry.get("description") or src.get("description"),
             "language": entry.get("language") or src.get("language"),
             "stars": src["stargazers_count"],
             "forks": src["forks_count"],
         }
         for theme in ("dark", "light"):
-            dest = args.out / f"card-{src['name']}-{theme}.svg"
+            dest = args.out / f"card-{slug}-{theme}.svg"
             dest.write_text(render_repo(card, theme), encoding="utf-8")
-        print(f"wrote card-{src['name']}-*.svg  "
+        print(f"wrote card-{slug}-*.svg  "
               f"({card['stars']}star {card['forks']}fork {card['language']})")
 
 
